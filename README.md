@@ -1,52 +1,34 @@
-# Handwritten Digit Recognition using Neural Network
+# Handwritten Digit Recognition
 
-## Project Overview
-This project implements a Multi-Layer Perceptron (MLP) Neural Network to classify handwritten digits from 0 to 9 using the MNIST dataset.
+## About the Project
+This project focuses on handwritten digit recognition using the MNIST dataset.
+
+It explores how machine learning techniques can be applied to recognize handwritten digits (0–9) from image data.
+
+## Project Objectives
+- Understand the process of handwritten digit classification.
+- Apply machine learning techniques to image recognition.
+- Implement the classification task using different tools.
+- Compare the performance and results of the implemented approaches.
+
+## Project Implementations
+The project consists of two main implementations:
+- **Python:** A neural network-based implementation.
+- **Weka:** A machine learning implementation using Weka.
+
+Each implementation has its own folder containing its source files, documentation, and results.
+
+## Performance Comparison
+The project aims to compare both implementations based on their performance and evaluation results using the same classification task.
 
 ## Dataset
-MNIST Handwritten Digits Dataset:
-- 60,000 training images.
-- 10,000 testing images.
-- Image dimensions: 28 × 28 pixels.
-- 10 classes (digits 0–9).
+The project uses the MNIST dataset, a widely used dataset of handwritten digit images.
 
-## Technologies Used
-- Python
-- TensorFlow / Keras
-- NumPy
-- Matplotlib
-- Scikit-learn
+## Repository Structure
+- `Python/` – Python implementation and its documentation.
+- `Weka/` – Weka implementation and its documentation.
 
-## Model Architecture
-- Input: 784 features.
-- Hidden Layer: 128 neurons with ReLU activation.
-- Output Layer: 10 neurons with Softmax activation.
+## Team
 
-## Project Workflow
-1. Dataset Loading
-2. Data Exploration
-3. Data Preprocessing
-4. Neural Network Construction
-5. Model Training
-6. Model Evaluation
-7. Results Visualization
-
-## Evaluation Metrics
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
-
-## How to Run
-
-1. Clone the repository.
-2. Create and activate a Python virtual environment.
-3. Install the required libraries using:
-
-   `pip install -r requirements.txt`
-
-4. Open `handwritten_digits.ipynb` in Visual Studio Code.
-5. Select the project's Python environment as the Jupyter kernel.
-6. Run the notebook cells in order.
+Developed as part of a university Data Mining project.
 
